@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elegant Spaces - Interior Design Studio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f5f5;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:#4e342e;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#6d4c41;
+padding:12px;
+text-align:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ffeb3b;
+}
+
+section{
+padding:40px;
+}
+
+.container{
+width:90%;
+margin:auto;
+}
+
+.hero img{
+width:100%;
+height:450px;
+object-fit:cover;
+border-radius:10px;
+}
+
+h2{
+color:#4e342e;
+margin-bottom:15px;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:space-between;
+gap:20px;
+}
+
+.card{
+background:white;
+width:30%;
+padding:15px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.2);
+text-align:center;
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table,th,td{
+border:1px solid #555;
+}
+
+th{
+background:#4e342e;
+color:white;
+}
+
+th,td{
+padding:12px;
+text-align:center;
+}
+
+form{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+input,select,textarea{
+width:100%;
+padding:10px;
+margin-top:5px;
+margin-bottom:15px;
+border:1px solid #aaa;
+border-radius:5px;
+}
+
+button{
+background:#4e342e;
+color:white;
+padding:10px 25px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#3e2723;
+}
+
+iframe,
+embed,
+video{
+width:100%;
+height:400px;
+margin-top:15px;
+border:none;
+}
+
+footer{
+background:#4e342e;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+
+progress{
+width:100%;
+height:25px;
+}
+
+@media(max-width:768px){
+
+.card{
+width:100%;
+}
+
+.hero img{
+height:250px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Website Header -->
+
+<header>
+
+<h1>Elegant Spaces Interior Design Studio</h1>
+
+<p>Transforming Houses into Beautiful Homes</p>
+
+</header>
+
+<nav>
+
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#pricing">Pricing</a>
+<a href="#gallery">Gallery</a>
+<a href="#media">Media</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+<div class="hero">
+
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200" alt="Interior Design">
+
+</div>
+
+<section id="about">
+
+<div class="container">
+
+<h2>About Our Studio</h2>
+
+<p>
+Elegant Spaces is an interior design studio specializing in modern,
+luxury, and customized interiors. We design beautiful living rooms,
+bedrooms, kitchens, offices, and commercial spaces.
+</p>
+
+<h3>Why Choose Us?</h3>
+
+<p>
+✔ Professional Designers<br>
+✔ Premium Materials<br>
+✔ Affordable Pricing<br>
+✔ On-Time Delivery
+</p>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<div class="container">
+
+<h2>Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=600">
+
+<h3>Living Room</h3>
+
+<p>Modern and luxury living room interiors.</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600">
+
+<h3>Bedroom</h3>
+
+<p>Comfortable and stylish bedroom designs.</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600">
+
+<h3>Kitchen</h3>
+
+<p>Functional modular kitchen interiors.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="pricing">
+
+<div class="container">
+
+<h2>Pricing Table</h2>
+
+<table>
+
+<tr>
+
+<th>Package</th>
+<th>Area</th>
+<th>Price</th>
+
+</tr>
+
+<tr>
+
+<td>Basic</td>
+<td>1 BHK</td>
+<td>$1,000</td>
+
+</tr>
+
+<tr>
+
+<td>Standard</td>
+<td>2 BHK</td>
+<td>$2,500</td>
+
+</tr>
+
+<tr>
+
+<td>Premium</td>
+<td>Villa</td>
+<td>$5,000</td>
+
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<div class="container">
+
+<h2>Project Completion Progress</h2>
+
+<label>Living Room</label>
+
+<progress value="95" max="100"></progress>
+
+<br><br>
+
+<label>Bedroom</label>
+
+<progress value="85" max="100"></progress>
+
+<br><br>
+
+<label>Kitchen</label>
+
+<progress value="90" max="100"></progress>
+
+</div>
+
+</section>
+
+<section id="media">
+
+<div class="container">
+
+<h2>Studio Introduction Video</h2>
+
+<video controls>
+
+<source src="sample.mp4" type="video/mp4">
+
+</video>
+
+<h2>Relaxing Background Audio</h2>
+
+<audio controls>
+
+<source src="C:\Users\Devar\Downloads\music.mp3.mp3" type="audio/mpeg">
+
+</audio>
+
+<h2>Interior Design PDF</h2>
+
+<embed src="sample.pdf" type="application/pdf">
+
+<h2>Interior Design Inspiration</h2>
+
+<iframe src="https://www.youtube.com/embed/ScMzIvxBSi4"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="container">
+
+<h2>Book a Free Consultation</h2>
+
+<form>
+
+<fieldset>
+
+<legend>Customer Details</legend>
+
+<label>Full Name</label>
+
+<input type="text" placeholder="Enter your name" required>
+
+<label>Email</label>
+
+<input type="email" placeholder="Enter your email">
+
+<label>Phone</label>
+
+<input type="tel" placeholder="Enter phone number">
+
+<label>City</label>
+
+<input type="text">
+
+<label>Select Design Type</label>
+
+<select>
+
+<option>Modern</option>
+
+<option>Luxury</option>
+
+<option>Minimalist</option>
+
+<option>Classic</option>
+
+</select>
+
+<label>Preferred Budget</label>
+
+<input type="number">
+
+<label>Project Details</label>
+
+<textarea rows="5"></textarea>
+
+<button type="submit">Submit</button>
+
+</fieldset>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>&copy; 2026 Elegant Spaces Interior Design Studio</p>
+
+<p>
+
+Visit Our Website:
+
+<a href="https://www.example.com" target="_blank" style="color:#ffeb3b;">
+Click Here
+</a>
+
+</p>
+
+</footer>
+
+</body>
+</html>
