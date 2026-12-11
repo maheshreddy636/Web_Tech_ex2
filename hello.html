@@ -244,7 +244,7 @@ bedrooms, kitchens, offices, and commercial spaces.
 
 <div class="card">
 
-<img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=600">
+<img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=600" alt="Living room design sample" loading="lazy">
 
 <h3>Living Room</h3>
 
@@ -254,7 +254,7 @@ bedrooms, kitchens, offices, and commercial spaces.
 
 <div class="card">
 
-<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600" alt="Bedroom design sample" loading="lazy">
 
 <h3>Bedroom</h3>
 
@@ -264,7 +264,7 @@ bedrooms, kitchens, offices, and commercial spaces.
 
 <div class="card">
 
-<img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600">
+<img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600" alt="Kitchen design sample" loading="lazy">
 
 <h3>Kitchen</h3>
 
@@ -354,29 +354,15 @@ bedrooms, kitchens, offices, and commercial spaces.
 
 <div class="container">
 
-<h2>Studio Introduction Video</h2>
-
-<video controls>
-
-<source src="sample.mp4" type="video/mp4">
-
-</video>
-
-<h2>Relaxing Background Audio</h2>
-
-<audio controls>
-
-<source src="C:\Users\Devar\Downloads\music.mp3.mp3" type="audio/mpeg">
-
-</audio>
-
-<h2>Interior Design PDF</h2>
-
-<embed src="sample.pdf" type="application/pdf">
+<details id="local-media">
+<summary>Optional local media examples</summary>
+<p>Supply the files described in the README, then open each example.</p>
+<p><a href="media/studio.mp4">Studio video</a> · <a href="media/studio.mp3">Audio sample</a> · <a href="media/studio.pdf">Studio brochure (PDF)</a></p>
+</details>
 
 <h2>Interior Design Inspiration</h2>
 
-<iframe src="https://www.youtube.com/embed/ScMzIvxBSi4"
+<iframe title="Design inspiration video" loading="lazy" src="https://www.youtube.com/embed/ScMzIvxBSi4"
 allowfullscreen>
 </iframe>
 
@@ -390,31 +376,31 @@ allowfullscreen>
 
 <h2>Book a Free Consultation</h2>
 
-<form>
+<form id="consultation">
 
 <fieldset>
 
 <legend>Customer Details</legend>
 
-<label>Full Name</label>
+<label for="field-0">Full Name</label>
 
-<input type="text" placeholder="Enter your name" required>
+<input id="field-0" type="text" placeholder="Enter your name" required>
 
-<label>Email</label>
+<label for="field-1">Email</label>
 
-<input type="email" placeholder="Enter your email">
+<input id="field-1" type="email" placeholder="Enter your email">
 
-<label>Phone</label>
+<label for="field-2">Phone</label>
 
-<input type="tel" placeholder="Enter phone number">
+<input id="field-2" type="tel" placeholder="Enter phone number">
 
-<label>City</label>
+<label for="field-3">City</label>
 
-<input type="text">
+<input id="field-3" type="text">
 
-<label>Select Design Type</label>
+<label for="field-4">Select Design Type</label>
 
-<select>
+<select id="field-4">
 
 <option>Modern</option>
 
@@ -426,18 +412,19 @@ allowfullscreen>
 
 </select>
 
-<label>Preferred Budget</label>
+<label for="field-5">Preferred Budget</label>
 
-<input type="number">
+<input id="field-5" type="number">
 
-<label>Project Details</label>
+<label for="field-6">Project Details</label>
 
-<textarea rows="5"></textarea>
+<textarea id="field-6" rows="5"></textarea>
 
 <button type="submit">Submit</button>
 
 </fieldset>
 
+<p id="form-status" role="status"></p>
 </form>
 
 </div>
@@ -450,15 +437,17 @@ allowfullscreen>
 
 <p>
 
-Visit Our Website:
-
-<a href="https://www.example.com" target="_blank" style="color:#ffeb3b;">
-Click Here
-</a>
+<a href="#services">Back to studio services</a>
 
 </p>
 
 </footer>
 
+<script>
+document.getElementById("consultation").addEventListener("submit", function (event) {
+  event.preventDefault();
+  document.getElementById("form-status").textContent = "Practice form complete. Your details stayed in this browser.";
+});
+</script>
 </body>
 </html>
